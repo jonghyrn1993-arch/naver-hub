@@ -18390,7 +18390,7 @@
   "categoryNo": "78",
   "parentCategoryNo": "56",
   "sourceCode": "0",
-  "commentCount": "2",
+  "commentCount": "6",
   "readCount": "",
   "addDate": "2026. 12. 4.",
   "openType": "2",
@@ -18403,5 +18403,27 @@
   "isBlockTmpForced": 0,
   "postProductStatus": "",
   "url": "https://blog.naver.com/100755/224503831963"
+ },
+ {
+  "sellerServiceStatus": "",
+  "logNo": "224506539887",
+  "title": "간만에 들려본 수원 행궁동 분위기 좋은 맛집 운멜로키친 3호점",
+  "encodedTitle": "%EA%B0%84%EB%A7%8C%EC%97%90+%EB%93%A4%EB%A0%A4%EB%B3%B8+%EC%88%98%EC%9B%90+%ED%96%89%EA%B6%81%EB%8F%99+%EB%B6%84%EC%9C%84%EA%B8%B0+%EC%A2%8B%EC%9D%80+%EB%A7%9B%EC%A7%91+%EC%9A%B4%EB%A9%9C%EB%A1%9C%ED%82%A4%EC%B9%9C+3%ED%98%B8%EC%A0%90",
+  "categoryNo": "65",
+  "parentCategoryNo": "56",
+  "sourceCode": "0",
+  "commentCount": "",
+  "readCount": "",
+  "addDate": "9시간 전",
+  "openType": "2",
+  "searchYn": "true",
+  "greenReviewBannerYn": false,
+  "memologMovingYn": "0",
+  "isPostSelectable": "0",
+  "isPostNotOpen": "0",
+  "isPostBlocked": 0,
+  "isBlockTmpForced": 0,
+  "postProductStatus": "",
+  "url": "https://blog.naver.com/100755/224506539887"
  }
 ]
